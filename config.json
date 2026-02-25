@@ -1,0 +1,10 @@
+{
+  "_comment": "recursive: true = search all subdirs; false = only direct .txt in subdir. subdir: \"\" = data/text_files; or e.g. \"petition_decisions/RXPTDI\" to limit search.",
+  "recursive": true,
+  "subdir": "",
+  "keep_min": 6,
+  "ignore_min": 6,
+  "filter_ptol_forms": true,
+  "filter_transmittal_form": true,
+  "case_sensitive": true
+}
